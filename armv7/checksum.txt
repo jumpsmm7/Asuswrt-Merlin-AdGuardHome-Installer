@@ -2,4 +2,4 @@
 # file	channel	version	md5	sha256
 AdGuardHome_stable_linux_armv7.tar.gz	stable	version=v1.0.0	9a32ccd141a1942c2ac4f599547744c8	7daac1e31ad5b244dd2bb87dca686f55a291156b2ea0477041acdf2cf3b23165
 AdGuardHome_beta_linux_armv7.tar.gz	beta	version=v1.1.0-b.1	baacf3e13068c4fbe26a6b00ced18058	bb585837be02fc7ec456eddf3d8d1117f6fbfa98c5d876cdbe8cbb4cdd55677f
-AdGuardHome_edge_linux_armv7.tar.gz	edge	version=v1.0.0-a.145+139154d3	235a30b6a94da58ab4f8fd4f6977ebf0	862076db4438434c5e469ec2de295cd6d51c255947d09ac79966a43ebd351382
+AdGuardHome_edge_linux_armv7.tar.gz	edge	version=v1.1.0-a.26+fb06c1e4	faeec6ae4b6a365273ce7f11787bea43	b7f706e9cecc0a3eebc31d142659b5bee675254d22fd9d625e03fcfcdab88381
