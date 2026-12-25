@@ -2,4 +2,4 @@
 # file	channel	upstream_channel	version
 AdGuardHome_stable_linux_armv5.tar.gz	stable	release	version=v1.0.3
 AdGuardHome_beta_linux_armv5.tar.gz	beta	beta	version=v1.1.0-b.3
-AdGuardHome_edge_linux_armv5.tar.gz	edge	edge	version=v1.1.0-a.61+ad5429a3
+AdGuardHome_edge_linux_armv5.tar.gz	edge	edge	version=v1.1.0-a.63+36a05268
